@@ -210,15 +210,15 @@ body{
 .g-sauce{animation:sauceLift var(--T) var(--ease) infinite}
 @keyframes sauceLift{
   0%,56%{transform:translateY(0)}
-  62%,66%{transform:translateY(-52px)}
-  72%{transform:translateY(-52px)}
+  62%,66%{transform:translateY(-38px)}
+  72%{transform:translateY(-38px)}
   78%,100%{transform:translateY(0)}
 }
 .g-top{animation:topLift var(--T) var(--ease) infinite}
 @keyframes topLift{
   0%,56%{transform:translateY(0)}
-  62%,66%{transform:translateY(-118px)}
-  72%{transform:translateY(-118px)}
+  62%,66%{transform:translateY(-84px)}
+  72%{transform:translateY(-84px)}
   78%,100%{transform:translateY(0)}
 }
 .halo{animation:haloPulse var(--T) var(--ease) infinite}
@@ -252,7 +252,7 @@ body{
   padding:3px 8px; border-radius:999px; backdrop-filter:blur(6px)}
 .lb i{width:34px; height:1px; background:rgba(198,218,255,.45)}
 .lb-waffle{left:1%; top:44%}
-.lb-pack{left:0%; top:78%}
+.lb-pack{right:0%; top:68%; flex-direction:row-reverse}
 .lb-sauce{right:0%; top:40%; flex-direction:row-reverse}
 .lb-top{right:1%; top:18%; flex-direction:row-reverse}
 .lb-waffle{animation:lb1 var(--T) var(--ease) infinite}
@@ -335,7 +335,7 @@ body.replay-all *,body.replay-all *::before,body.replay-all *::after{animation-d
   .caps{bottom:0}
   .lb b{font-size:11px}
   .lb-waffle{left:2%; top:40%}
-  .lb-pack{left:1%; top:86%}
+  .lb-pack{right:0%; top:64%}
   .lb-sauce{right:0%; top:38%}
   .lb-top{right:2%; top:14%}
 }
