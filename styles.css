@@ -324,14 +324,15 @@ body.replay-all *,body.replay-all *::before,body.replay-all *::after{animation-d
   body{padding:28px}
   .card{max-width:980px; height:min(74dvh,600px);
     grid-template-columns:1fr 1fr; grid-template-rows:minmax(0,1fr) auto;
-    grid-template-areas:"copy scene" "foot foot";
+    grid-template-areas:"copy scene" "foot scene";
     border-radius:30px}
   .copy{grid-area:copy; align-self:center; text-align:right; padding:0 12px 0 44px}
   .kicker{justify-content:flex-start}
   .head{font-size:clamp(32px,2.9vw,44px); line-height:1.1}
   .sub{font-size:13.5px; max-width:32ch; margin-right:0}
   .scene{grid-area:scene; padding:14px 10px 30px}
-  .foot{grid-area:foot; padding:0 30px 18px}
+  .foot{grid-area:foot; padding:0 12px 24px 44px}
+  .caps{display:none}
   .caps{bottom:0}
   .lb b{font-size:11px}
   .lb-waffle{left:2%; top:40%}
